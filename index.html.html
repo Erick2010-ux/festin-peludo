@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Festin Peludo es un albergue comunitario en Hacienda Cuautitlán apoyado en La Casa de Cultura para rescatar, alimentar y dar en adopción a perritos en situación de calle.">
+    <meta name="theme-color" content="#FAF6F0">
+    <title>Festin Peludo | Una patita a la vez — Hacienda Cuautitlán</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Fraunces', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        paper: {
+                            DEFAULT: '#FAF6F0',
+                            warm: '#F2EBE0',
+                            card: '#FFFDF9',
+                        },
+                        ink: {
+                            DEFAULT: '#23201E',
+                            muted: '#5C554F',
+                        },
+                        terracotta: {
+                            DEFAULT: '#C85A32',
+                            dark: '#A64623',
+                        },
+                        sage: {
+                            DEFAULT: '#4A6B5D',
+                            light: '#E3ECE7',
+                        },
+                        ochre: {
+                            DEFAULT: '#D99B38',
+                            light: '#F9EEDB',
+                        }
+                    },
+                    boxShadow: {
+                        'editorial': '5px 5px 0px #23201E',
+                        'editorial-sm': '3px 3px 0px #23201E',
+                        'editorial-terracotta': '5px 5px 0px #C85A32',
+                    }
+                }
+            }
+        }
+    </script>
+
+        <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased selection:bg-ochre-light selection:text-ink">
+
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:bg-ink focus:text-paper focus:px-4 focus:py-2 focus:rounded-lg">
+        Saltar al contenido
+    </a>
+
+    
+    <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-sm border-b border-ink/15">
+        <nav class="site-nav max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between" aria-label="Navegación principal">
+            <a href="#inicio" class="site-brand group flex items-center gap-2.5 focus:outline-none" aria-label="Festin Peludo en Casa de Cultura de Hacienda de Cuautitlán, ir al inicio">
+                <span class="w-9 h-9 rounded-full bg-terracotta text-paper flex items-center justify-center font-serif font-bold text-lg border-editorial shadow-editorial-sm group-hover:-rotate-6 transition-transform">
+                    <img src="imagen2.png" alt="" class="w-full h-full rounded-full object-contain">
+                </span>
+                <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-ink leading-none">
+                    <span class="block">Festin Peludo</span>
+                    <span class="block mt-1 font-sans text-[8px] sm:text-[9px] uppercase tracking-wide text-terracotta">EN CASA DE CULTURA DE HACIENDA DE CUAUTITLAN</span>
+                </span>
+            </a>
+
+            
+            <div class="desktop-nav hidden lg:flex items-center gap-6 text-[15px] font-medium text-ink">
+                <a href="#mision-vision" class="hover:text-terracotta transition-colors">Misión y Visión</a>
+                <a href="#apoyos" class="hover:text-terracotta transition-colors">Cómo ayudar</a>
+                <a href="#adopcion" class="hover:text-terracotta transition-colors">Adopción</a>
+                <a href="#historias" class="hover:text-terracotta transition-colors">Historias</a>
+                <a href="#ubicacion" data-nav-ubicacion class="hover:text-terracotta transition-colors">Ubicación</a>
+                <a href="#quiero-ayudar" class="desktop-help-link font-semibold text-terracotta hover:text-terracotta-dark transition-colors">
+                    ¡Quiero ayudar!
+                </a>
+            </div>
+
+            <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"
+                class="lg:hidden p-2.5 rounded-xl border-editorial bg-paper-card text-ink shadow-editorial-sm active:translate-y-0.5">
+                <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+                </svg>
+                <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-ink/15 bg-paper-card px-6 py-6 space-y-3">
+            <a href="#mision-vision" class="block py-2 text-lg font-medium text-ink hover:text-terracotta mobile-link">Misión y Visión</a>
+            <a href="#apoyos" class="block py-2 text-lg font-medium text-ink hover:text-terracotta mobile-link">Cómo ayudar</a>
+            <a href="#adopcion" class="block py-2 text-lg font-medium text-ink hover:text-terracotta mobile-link">Adopción</a>
+            <a href="#historias" class="block py-2 text-lg font-medium text-ink hover:text-terracotta mobile-link">Historias</a>
+            <a href="#ubicacion" data-nav-ubicacion class="block py-2 text-lg font-medium text-ink hover:text-terracotta mobile-link">Ubicación</a>
+            <div class="pt-2">
+                <a href="#quiero-ayudar" class="mobile-link w-full inline-flex justify-center items-center gap-2 bg-terracotta text-paper font-semibold px-5 py-3.5 rounded-full border-editorial shadow-editorial-sm">
+                    ¡Quiero ayudar!
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="contenido">
+       
+        <section id="inicio" class="pt-10 pb-16 sm:pt-14 sm:pb-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                    
+                    <div class="lg:col-span-6 space-y-6 reveal">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-paper-warm border border-ink/20 text-xs sm:text-sm font-semibold tracking-wide uppercase text-ink-muted">
+                            <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+                            Albergue Comunitario • Hacienda Cuautitlán
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-5xl lg:text-[52px] font-bold leading-[1.08] tracking-tight text-ink">
+                            Un mundo más bonito, <span class="italic text-terracotta hand-underline">patita a patita.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+                            En Festin Peludo cuidamos a los perritos sin hogar de nuestra comunidad. Con alimento, adopciones responsables y mucha solidaridad vecinal, cada gesto transforma una vida.
+                        </p>
+
+                        <div class="bg-paper-card border-editorial rounded-2xl p-5 sm:p-6 shadow-editorial-sm">
+                            <div class="flex items-start gap-3.5">
+                                <span class="w-10 h-10 rounded-full bg-ochre-light border-editorial text-terracotta flex items-center justify-center shrink-0 mt-0.5 font-serif font-bold text-lg" aria-label="Espacio para agregar una imagen">
+                                    <img src="imagen%201.jpg" alt="" class="w-6 h-6 object-contain">
+                                </span>
+                                <div class="space-y-1.5">
+                                    <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-sage">Nuestros primeros pasos</span>
+                                    <p class="text-sm sm:text-[15px] text-ink leading-relaxed">
+                                        <strong>Festin Peludo es un albergue que está iniciando</strong> su labor con el respaldo de <strong>La Casa de Cultura de Hacienda Cuautitlán</strong>. En este espacio comunitario recibimos el apoyo directo de los vecinos para recaudar croquetas, recibir donaciones y promover la adopción responsable de perritos en situación de calle.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-4 pt-1">
+                            <a href="#quiero-ayudar" class="inline-flex items-center gap-2.5 bg-ink text-paper font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-terracotta hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                                Sumar mi ayuda ahora
+                                <span aria-hidden="true">→</span>
+                            </a>
+                            <a href="#mision-vision" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-full font-semibold text-ink border-editorial bg-paper-card hover:bg-paper-warm transition-colors">
+                                Misión y Visión
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 reveal">
+                        <div class="relative max-w-lg mx-auto lg:ml-auto">
+                            <figure class="relative">
+                                <div class="hero-photo-frame aspect-[4/4.3] bg-paper-warm">
+                                    <img src="imagen%201.jpg" alt="Imagen principal de Festin Peludo" class="w-full h-full object-cover object-center hover:scale-[1.02] transition-transform duration-700" fetchpriority="high">
+                                </div>
+                                <figcaption class="pt-3.5 pb-1 px-1 flex items-center justify-between gap-4 text-xs sm:text-sm text-ink-muted">
+                                    <span class="font-medium text-ink">Punto de acopio: La Casa de Cultura</span>
+                                    <span class="font-serif italic text-terracotta">Hacienda Cuautitlán</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="border-y-[1.5px] border-ink bg-sage text-paper py-6" aria-label="Nuestra esencia">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                <p class="font-serif text-xl sm:text-2xl font-medium tracking-tight">
+                    Una comunidad que alimenta, protege y encuentra hogares llenos de amor desde La Casa de Cultura.
+                </p>
+                <span class="inline-flex items-center gap-2 text-xs uppercase tracking-widest font-semibold bg-paper/15 px-3.5 py-1.5 rounded-full shrink-0">
+                    Cuautitlán • Estado de México
+                </span>
+            </div>
+        </section>
+
+        <section id="mision-vision" class="py-20 sm:py-24 bg-paper-warm/70 border-b border-ink/15">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl mb-12 reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Lo que nos guía cada día</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-ink mt-2 leading-tight">
+                        Nuestra <span class="italic text-terracotta">Misión y Visión</span>
+                    </h2>
+                    <p class="text-ink-muted text-base sm:text-lg mt-3 leading-relaxed">
+                        Somos un proyecto vecinal que crece paso a paso con transparencia y amor por los animales. Estas son las bases que sostienen nuestro trabajo.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <article class="reveal bg-paper-card rounded-xl border border-ink/15 p-6 sm:p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="imagen12.jpeg" alt="Imagen de la misión" class="w-10 h-10 rounded-full object-cover">
+                            <h3 class="text-xl sm:text-2xl font-semibold text-ink">Nuestra Misión</h3>
+                        </div>
+                        <p class="text-ink-muted text-base sm:text-[17px] leading-relaxed">
+                            Rescatar, alimentar y brindar atención básica a los perritos en situación de calle de Hacienda Cuautitlán, con el apoyo de vecinos y voluntarios en toda Hacienda de Cuautitlán, para fomentar la adopción responsable, la empatía y el cuidado digno de cada canino.
+                        </p>
+                    </article>
+
+                    <article class="reveal bg-paper-card rounded-xl border border-ink/15 p-6 sm:p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <img src="imagen11.jpeg" alt="Imagen de la visión" class="w-10 h-10 rounded-full object-cover">
+                            <h3 class="text-xl sm:text-2xl font-semibold text-ink">Nuestra Visión</h3>
+                        </div>
+                        <p class="text-ink-muted text-base sm:text-[17px] leading-relaxed">
+                            Consolidarnos como un apoyo y una red que se sostenga en Hacienda Cuautitlán, logrando así que en las calles no se vean perros callejeros y tengan su adopción, así como una alimentación y buena salud para cada peludo, y que se sientan queridos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="apoyos" class="py-20 sm:py-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="max-w-2xl mb-12 reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Juntos hacemos más</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-ink mt-2 leading-tight">
+                        Hay muchas formas de <span class="italic text-terracotta">dar una patita</span>
+                    </h2>
+                    <p class="text-ink-muted text-base sm:text-lg mt-3 leading-relaxed">
+                        Elige cómo te gustaría sumar desde La Casa de Cultura o en tu calle. Cada gesto cuenta para mejorar la vida de los perritos de Hacienda Cuautitlán.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <article class="support-pentagon-card reveal hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-serif text-2xl font-bold text-terracotta">01</span>
+                                <span class="image-pentagon w-12 h-12 bg-ochre-light border border-ink/20 flex items-center justify-center text-ink" aria-label="Espacio para imagen de donación de alimento">
+                                    <img src="imagen3.jpg" alt="" class="w-8 h-8 object-contain">
+                                </span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-ink mb-2.5">Donar alimento</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Las croquetas y sobres que nos llevas a La Casa de Cultura ayudan a que ningún lomito se quede con hambre.
+                            </p>
+                        </div>
+                        <a href="#quiero-ayudar" class="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-terracotta hover:text-terracotta-dark">
+                            Registrar donación <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <article class="support-pentagon-card reveal hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-serif text-2xl font-bold text-sage">02</span>
+                                <span class="image-pentagon w-12 h-12 bg-sage-light border border-ink/20 flex items-center justify-center text-sage" aria-label="Espacio para imagen de adopción canina">
+                                    <img src="imagen4.jpg" alt="" class="w-8 h-8 object-contain">
+                                </span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-ink mb-2.5">Adopción canina</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Adoptar es abrirle la puerta a un nuevo compañero de vida. Conoce nuestro acompañamiento responsable.
+                            </p>
+                        </div>
+                        <a href="#adopcion" class="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-sage hover:underline">
+                            Conocer el proceso <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <article class="support-pentagon-card reveal hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-serif text-2xl font-bold text-ochre">03</span>
+                                <span class="image-pentagon w-12 h-12 bg-ochre-light border border-ink/20 flex items-center justify-center text-ink" aria-label="Espacio para imagen de reporte de abandono">
+                                    <img src="imagen5.jpg" alt="" class="w-8 h-8 object-contain">
+                                </span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-ink mb-2.5">Reportar abandono</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Un aviso oportuno con la ubicación exacta puede ayudar a que un perrito en riesgo reciba resguardo.
+                            </p>
+                        </div>
+                        <a href="#reporte" class="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-ink hover:text-terracotta">
+                            Hacer un reporte <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <article class="support-pentagon-card reveal hover:-translate-y-1 transition-transform flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="font-serif text-2xl font-bold text-terracotta">04</span>
+                                <span class="image-pentagon w-12 h-12 bg-sage-light border border-ink/20 flex items-center justify-center text-sage" aria-label="Espacio para imagen de vacunación gratuita">
+                                    <img src="imagen6.jpg" alt="" class="w-8 h-8 object-contain">
+                                </span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-ink mb-2.5">Vacunación gratuita</h3>
+                            <p class="text-sm text-ink-muted leading-relaxed">
+                                Mantente atento a nuestras jornadas comunitarias de salud y prevención en Hacienda Cuautitlán.
+                            </p>
+                        </div>
+                        <a href="#contacto" class="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-terracotta hover:text-terracotta-dark">
+                            Ver redes sociales <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="adopcion" class="py-20 sm:py-24 bg-paper-warm/70 border-y border-ink/15">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+                    <div class="lg:col-span-5 reveal">
+                        <div class="bg-paper-card p-3.5 rounded-3xl border-editorial shadow-editorial">
+                            <div class="overflow-hidden rounded-2xl aspect-[4/4.5]">
+                                <img src="imagen7.jpg" alt="Perrito en adopción" class="w-full h-full object-cover" loading="lazy">
+                            </div>
+                            <p class="pt-3 px-1 text-xs text-ink-muted font-medium flex items-center justify-between">
+                                <span>Un hogar cambia toda su historia</span>
+                                <span class="text-sage font-bold">Adopción responsable</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6 reveal">
+                        <span class="text-xs font-bold uppercase tracking-widest text-sage">Adopta con el corazón</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-ink leading-tight">
+                            Tu mejor amigo podría estar <span class="italic text-terracotta">esperándote</span>
+                        </h2>
+                        <p class="text-base sm:text-lg text-ink-muted leading-relaxed">
+                            La adopción responsable es un compromiso para toda la vida. Visítanos en La Casa de Cultura o regístrate en nuestra sección de ayuda para conocer a los perritos que hoy buscan una familia.
+                        </p>
+
+                        <div class="pt-2">
+                            <a href="#quiero-ayudar" class="inline-flex items-center gap-2 bg-terracotta text-paper font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                                Preguntar por adopción
+                                <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="historias" class="py-20 sm:py-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10 reveal">
+                    <div class="max-w-2xl">
+                        <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Patitas rescatadas que hoy sonríen</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mt-2">
+                            Historias que nos <span class="italic text-terracotta">mueven</span>
+                        </h2>
+                        <p class="text-ink-muted mt-2">
+                            Conoce los relatos de perritos rescatados de la calle en nuestra comunidad que hoy disfrutan de una vida digna, segura y llena de amor.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+                        <span id="story-counter" class="text-sm font-serif font-bold text-ink px-4 py-1.5 rounded-full bg-paper-warm border-editorial shadow-editorial-sm">
+                            Historia 1 de 4
+                        </span>
+                    </div>
+                </div>
+
+                <div class="relative rounded-2xl border-editorial bg-paper-card shadow-editorial reveal" aria-roledescription="carrusel" aria-label="Historias de perritos rescatados">
+                    <button type="button" id="carousel-prev" aria-label="Historia anterior"
+                        class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full border-editorial bg-paper-card/95 text-ink font-bold text-xl flex items-center justify-center shadow-editorial-sm hover:bg-terracotta hover:text-paper active:scale-95 transition-all">
+                        ←
+                    </button>
+
+                    <button type="button" id="carousel-next" aria-label="Siguiente historia"
+                        class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full border-editorial bg-paper-card/95 text-ink font-bold text-xl flex items-center justify-center shadow-editorial-sm hover:bg-terracotta hover:text-paper active:scale-95 transition-all">
+                        →
+                    </button>
+
+                    <div class="overflow-hidden rounded-2xl">
+                        <div id="carousel-track" class="flex transition-transform duration-500 ease-out">
+                            <article class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12" aria-label="1 de 4: Kiara">
+                                <div class="md:col-span-6 aspect-[16/11] md:aspect-auto md:h-[440px] overflow-hidden bg-paper-warm relative">
+                                    <img src="imagen8.jpeg" alt="Imagen de la historia de Kiara" class="w-full h-full object-cover" loading="lazy">
+                                    <span class="story-image-caption absolute bottom-3 left-3 px-3 py-1 rounded-full bg-ink/85 text-paper text-xs font-semibold">
+                                        Rescatada en el mercado de Hacienda Cuautitlán
+                                    </span>
+                                </div>
+                                <div class="md:col-span-6 p-8 sm:p-12 md:px-16 flex flex-col justify-center bg-paper-card border-t-[1.5px] md:border-t-0 md:border-l-[1.5px] border-ink">
+                                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                                        <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-light text-sage">Adoptada</span>
+                                        <span class="text-xs font-semibold text-ink-muted">• Relato #01</span>
+                                    </div>
+                                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3">Kiara: una vida nueva y renovada</h3>
+                                    <p class="text-ink-muted leading-relaxed text-sm sm:text-base mb-4">
+                                        Kiara era una perrita pequeña que vivía en situación de calle. Sufrió maltrato y buscaba alimento día tras día en el mercado de Hacienda Cuautitlán. Una pareja decidió adoptarla.
+                                    </p>
+                                    <div class="text-ink text-sm sm:text-base bg-paper-warm p-3.5 rounded-xl border border-ink/15">
+                                        <strong>Su vida hoy:</strong> Vive con su familia adoptiva en Villa del Carbón.
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12" aria-label="2 de 4: Cachorros abandonados">
+                                <div class="md:col-span-6 aspect-[16/11] md:aspect-auto md:h-[440px] overflow-hidden bg-paper-warm relative">
+                                    <img src="imagen13.jpeg" alt="Imagen de los cachorros abandonados" class="w-full h-full object-cover" loading="lazy">
+                                    <span class="story-image-caption absolute bottom-3 left-3 px-3 py-1 rounded-full bg-ink/85 text-paper text-xs font-semibold">
+                                        Apoyo de vecinos
+                                    </span>
+                                </div>
+                                <div class="md:col-span-6 p-8 sm:p-12 md:px-16 flex flex-col justify-center bg-paper-card border-t-[1.5px] md:border-t-0 md:border-l-[1.5px] border-ink">
+                                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                                        <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-terracotta/15 text-terracotta">Vacunados y atendidos</span>
+                                        <span class="text-xs font-semibold text-ink-muted">• Relato #02</span>
+                                    </div>
+                                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3">Cachorros abandonados con desnutrición</h3>
+                                    <p class="text-ink-muted leading-relaxed text-sm sm:text-base mb-4">
+                                        Los cachorros vivían en la calle, con desnutrición y sin vacunas. Personas de los alrededores les dieron comida y agua.
+                                    </p>
+                                    <div class="text-ink text-sm sm:text-base bg-paper-warm p-3.5 rounded-xl border border-ink/15">
+                                        <strong>Su situación hoy:</strong> Ya fueron vacunados y recibieron alimento y agua.
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12" aria-label="3 de 4: El pequeño Toby">
+                                <div class="md:col-span-6 aspect-[16/11] md:aspect-auto md:h-[440px] overflow-hidden bg-paper-warm relative">
+                                    <img src="imagen10.jpeg" alt="Imagen de la historia de Toby" class="w-full h-full object-cover" loading="lazy">
+                                    <span class="story-image-caption absolute bottom-3 left-3 px-3 py-1 rounded-full bg-ink/85 text-paper text-xs font-semibold">
+                                        Calle Hacienda Olivos
+                                    </span>
+                                </div>
+                                <div class="md:col-span-6 p-8 sm:p-12 md:px-16 flex flex-col justify-center bg-paper-card border-t-[1.5px] md:border-t-0 md:border-l-[1.5px] border-ink">
+                                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                                        <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-ochre-light text-ink">Apoyo vecinal</span>
+                                        <span class="text-xs font-semibold text-ink-muted">• Relato #03</span>
+                                    </div>
+                                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3">El pequeño Toby</h3>
+                                    <p class="text-ink-muted leading-relaxed text-sm sm:text-base mb-4">
+                                        Toby rondaba a diario por las calles de Hacienda de Cuautitlán, especialmente por la calle Hacienda Olivos. Algunas personas de la zona le daban de comer.
+                                    </p>
+                                    <div class="text-ink text-sm sm:text-base bg-paper-warm p-3.5 rounded-xl border border-ink/15">
+                                        <strong>Su estado de vacunación:</strong> Aún no se sabía si estaba vacunado.
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12" aria-label="4 de 4: El chiquillo Maxi">
+                                <div class="md:col-span-6 aspect-[16/11] md:aspect-auto md:h-[440px] overflow-hidden bg-paper-warm relative">
+                                    <img src="imagen11.jpeg" alt="Imagen de la historia de Maxi" class="w-full h-full object-cover" loading="lazy">
+                                    <span class="story-image-caption absolute bottom-3 left-3 px-3 py-1 rounded-full bg-ink/85 text-paper text-xs font-semibold">
+                                        Apoyo de vecinos
+                                    </span>
+                                </div>
+                                <div class="md:col-span-6 p-8 sm:p-12 md:px-16 flex flex-col justify-center bg-paper-card border-t-[1.5px] md:border-t-0 md:border-l-[1.5px] border-ink">
+                                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                                        <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sage-light text-sage">Bien educado</span>
+                                        <span class="text-xs font-semibold text-ink-muted">• Relato #04</span>
+                                    </div>
+                                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3">El chiquillo Maxi</h3>
+                                    <p class="text-ink-muted leading-relaxed text-sm sm:text-base mb-4">
+                                        Maxi era un perro de raza mediana, estaba en buen estado y era muy bien educado. A algunas personas les daba miedo y no se acercaban.
+                                    </p>
+                                    <div class="text-ink text-sm sm:text-base bg-paper-warm p-3.5 rounded-xl border border-ink/15">
+                                        <strong>Apoyo recibido:</strong> Otras personas sí se acercaban para darle comida.
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-5 flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between">
+                    <div class="flex items-center gap-2.5" role="group" aria-label="Elegir historia de rescate">
+                        <button type="button" class="carousel-dot w-8 h-2.5 rounded-full bg-terracotta transition-all" data-slide="0" aria-label="Mostrar historia 1: Kiara" aria-current="true"></button>
+                        <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-ink/25 hover:bg-ink/50 transition-all" data-slide="1" aria-label="Mostrar historia 2: Cachorros abandonados"></button>
+                        <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-ink/25 hover:bg-ink/50 transition-all" data-slide="2" aria-label="Mostrar historia 3: El pequeño Toby"></button>
+                        <button type="button" class="carousel-dot w-2.5 h-2.5 rounded-full bg-ink/25 hover:bg-ink/50 transition-all" data-slide="3" aria-label="Mostrar historia 4: El chiquillo Maxi"></button>
+                    </div>
+                    <span class="max-w-full text-xs text-ink-muted italic sm:text-right">Usa las flechas ← y → sobre los recuadros para cambiar de historia</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="reporte" class="py-20 sm:py-24 bg-ink text-paper">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+                    <div class="lg:col-span-5 space-y-5 reveal">
+                        <span class="text-xs font-bold uppercase tracking-widest text-ochre">Tu aviso puede ayudar</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight text-paper">
+                            ¿Viste un perrito en <span class="italic text-ochre">situación de abandono?</span>
+                        </h2>
+                        <p class="text-paper/80 leading-relaxed text-base">
+                            Difunde lo que viste para que la comunidad de Hacienda Cuautitlán esté informada. Evita ponerte en riesgo y no te acerques de golpe si el perrito está asustado o herido.
+                        </p>
+                        <div class="p-4 rounded-xl bg-paper/10 border border-paper/15 text-sm text-paper/90">
+                            Atención comunitaria coordinada desde <strong>La Casa de Cultura</strong>, Hacienda Cuautitlán, Estado de México.
+                        </div>
+                    </div>
+
+                    <form id="report-form" novalidate class="lg:col-span-7 bg-paper text-ink rounded-2xl border-editorial p-6 sm:p-9 shadow-editorial-terracotta space-y-5 reveal">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-ink">Prepara un aviso comunitario</h3>
+                            <p class="text-sm text-ink-muted mt-1">
+                                Al continuar, copiaremos el reporte listo y abriremos Instagram para que lo pegues en un mensaje directo.
+                            </p>
+                        </div>
+
+                        <div>
+                            <label for="report-location" class="block text-sm font-bold text-ink mb-2">¿En qué lugar lo viste?</label>
+                            <input id="report-location" name="location" type="text" required
+                                placeholder="Calle, esquina, parque o referencia cercana"
+                                class="w-full px-4 py-3 rounded-xl bg-paper-card border-editorial focus:outline-none focus:ring-2 focus:ring-terracotta text-ink placeholder:text-ink-muted/60">
+                        </div>
+
+                        <div>
+                            <label for="report-details" class="block text-sm font-bold text-ink mb-2">¿Qué observaste?</label>
+                            <textarea id="report-details" name="details" rows="3" required
+                                placeholder="Describe brevemente su aspecto, tamaño o situación"
+                                class="w-full px-4 py-3 rounded-xl bg-paper-card border-editorial focus:outline-none focus:ring-2 focus:ring-terracotta text-ink placeholder:text-ink-muted/60"></textarea>
+                        </div>
+
+                        <div class="pt-1 flex flex-wrap items-center justify-between gap-4">
+                            <button type="submit" class="inline-flex items-center gap-2 bg-terracotta text-paper font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                                Preparar aviso
+                                <span aria-hidden="true">→</span>
+                            </button>
+                            <span class="text-xs text-ink-muted">Se abrirá @festin_peludo</span>
+                        </div>
+
+                        <div id="report-feedback" role="status" aria-live="polite" class="hidden rounded-xl p-4 text-sm border"></div>
+                        <button id="report-delete-btn" type="button"
+                            class="hidden inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-terracotta bg-paper-card text-sm font-semibold text-terracotta hover:bg-terracotta hover:text-paper transition-colors">
+                            Eliminar aviso
+                        </button>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="ubicacion" class="py-20 sm:py-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8">
+                <div id="ubicacion-highlight-banner" class="mb-10 p-5 sm:p-6 rounded-2xl bg-ochre-light border-editorial shadow-editorial-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all">
+                    <div class="flex items-start gap-3.5">
+                        <span class="w-10 h-10 rounded-full bg-terracotta text-paper border-editorial flex items-center justify-center font-serif font-bold text-lg shrink-0" aria-hidden="true">
+                        </span>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Punto oficial de encuentro</span>
+                            <p class="text-ink font-medium text-sm sm:text-base mt-0.5 leading-relaxed">
+                                <strong>Festin Peludo es una comunidad ubicada en "La Casa de Cultura" en Hacienda Cuautitlán.</strong> Aquí nos reunimos para recibir donaciones de alimento, coordinar adopciones responsables y atender a los vecinos que desean sumarse.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                    <div class="lg:col-span-5 space-y-5 reveal">
+                        <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Estamos cerca</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink leading-tight">
+                            Nos encuentras en <span class="italic text-terracotta">La Casa de Cultura</span> de Hacienda Cuautitlán.
+                        </h2>
+                        <p class="text-ink-muted leading-relaxed">
+                            Festin Peludo opera como comunidad solidaria dentro de <strong>La Casa de Cultura en Hacienda Cuautitlán</strong>. Consulta el mapa de la zona o escríbenos para coordinar tu entrega de apoyo.
+                        </p>
+                        <address class="not-italic p-4 rounded-xl bg-paper-warm border-editorial text-ink font-medium leading-relaxed shadow-editorial-sm">
+                            <strong>La Casa de Cultura — Hacienda Cuautitlán</strong><br>
+                            Hacienda Laureles, Hacienda El Nogal esq,<br>
+                            Hacienda Cuautitlán, 54840 Cuautitlán, Méx.
+                        </address>
+                        <div class="pt-1">
+                            <a href="https://www.google.com/maps/search/?api=1&amp;query=Hacienda+Laureles%2C+Hacienda+El+Nogal+esq%2C+Hacienda+Cuautitlan%2C+54840+Cuautitl%C3%A1n%2C+M%C3%A9x."
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-5 py-3 rounded-full border-editorial bg-paper-card font-semibold text-ink shadow-editorial-sm hover:bg-ink hover:text-paper transition-colors">
+                                Abrir en Google Maps
+                                <span aria-hidden="true">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 reveal">
+                        <div class="rounded-2xl overflow-hidden border-editorial shadow-editorial bg-paper-warm h-[340px] sm:h-[400px]">
+                            <iframe
+                                class="w-full h-full border-0"
+                                title="Mapa de La Casa de Cultura en Hacienda Laureles y Hacienda El Nogal, Hacienda Cuautitlán"
+                                src="https://www.google.com/maps?q=Hacienda+Laureles%2C+Hacienda+El+Nogal+esq%2C+Hacienda+Cuautitlan%2C+54840+Cuautitl%C3%A1n%2C+M%C3%A9x.&amp;output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="quiero-ayudar" class="py-20 sm:py-24 bg-paper-warm/80 border-t border-ink/15">
+            <div class="max-w-6xl mx-auto px-5 sm:px-8 space-y-10">
+                <div class="max-w-2xl reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Registro comunitario</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-ink mt-2 leading-tight">
+                        ¡Quiero <span class="italic text-terracotta">ayudar!</span>
+                    </h2>
+                    <p class="text-ink-muted text-base sm:text-lg mt-3 leading-relaxed">
+                        Ingresa tus datos para registrar tu donación, voluntariado o solicitud de adopción en <strong>La Casa de Cultura</strong>. Cada registro aparece al instante en nuestro historial comunitario.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <form id="help-form" novalidate class="lg:col-span-5 bg-paper-card rounded-2xl border-editorial p-6 sm:p-8 shadow-editorial space-y-5 reveal">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-ink">Registra tu apoyo</h3>
+                            <p class="text-sm text-ink-muted mt-1">
+                                Completa los campos para sumarte al historial solidario de Festin Peludo.
+                            </p>
+                        </div>
+
+                        <div>
+                            <label for="help-name" class="block text-sm font-bold text-ink mb-1.5">Nombre completo o familia *</label>
+                            <input id="help-name" name="name" type="text" required placeholder="Ej. Mariana López"
+                                class="w-full px-4 py-3 rounded-xl bg-paper border-editorial focus:outline-none focus:ring-2 focus:ring-terracotta text-ink placeholder:text-ink-muted/60">
+                        </div>
+
+                        <div>
+                            <label for="help-type" class="block text-sm font-bold text-ink mb-1.5">Tipo de apoyo *</label>
+                            <select id="help-type" name="type" required
+                                class="w-full px-4 py-3 rounded-xl bg-paper border-editorial focus:outline-none focus:ring-2 focus:ring-terracotta text-ink font-medium">
+                                <option value="Donación de alimento">Donación de alimento</option>
+                                <option value="Voluntariado">Voluntariado</option>
+                                <option value="Adopción">Adopción</option>
+                                <option value="Vacunación gratuita">Vacunación gratuita</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="help-notes" class="block text-sm font-bold text-ink mb-1.5">Mensaje / Detalle *</label>
+                            <textarea id="help-notes" name="notes" rows="3" required placeholder="Ej. Llevo 5 kg de croquetas este sábado a La Casa de Cultura"
+                                class="w-full px-4 py-3 rounded-xl bg-paper border-editorial focus:outline-none focus:ring-2 focus:ring-terracotta text-ink placeholder:text-ink-muted/60"></textarea>
+                        </div>
+
+                        <button id="help-submit-btn" type="submit"
+                            class="w-full inline-flex items-center justify-center gap-2 bg-terracotta text-paper font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                            Guardar en el historial
+                        </button>
+
+                        <div id="help-feedback" role="status" aria-live="polite" class="hidden rounded-xl p-3.5 text-sm border font-medium"></div>
+                    </form>
+
+                    <div class="lg:col-span-7 bg-paper-card rounded-2xl border-editorial p-6 sm:p-8 shadow-editorial reveal">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-ink/15">
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-sage animate-pulse"></span>
+                                    <span class="text-xs font-bold uppercase tracking-widest text-sage">Bitácora comunitaria en vivo</span>
+                                </div>
+                                <h3 class="font-serif text-2xl font-bold text-ink mt-1">Historial de ayudas registradas</h3>
+                            </div>
+                            <span id="history-count" class="px-3.5 py-1 rounded-full bg-paper-warm border-editorial text-xs font-bold text-ink shadow-editorial-sm">
+                                0 registros
+                            </span>
+                        </div>
+
+                        <div id="help-history-list" class="mt-5 space-y-3.5 max-h-[470px] overflow-y-auto pr-1">
+                            <p class="text-sm text-ink-muted py-6 text-center">Cargando historial de la comunidad...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-16 sm:py-20">
+            <div class="max-w-4xl mx-auto px-5 sm:px-8 reveal">
+                <div class="bg-sage-light border-editorial rounded-3xl p-8 sm:p-14 text-center shadow-editorial">
+                    <img src="imagen12.jpeg" alt="Perrito de Festin Peludo" class="w-16 h-16 mx-auto mb-5 rounded-full overflow-hidden border-editorial shadow-editorial-sm object-cover" loading="lazy">
+
+                    <span class="text-xs font-bold uppercase tracking-widest text-sage">Una patita hace la diferencia</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-ink mt-2 mb-4">
+                        ¿Te sumas a la manada?
+                    </h2>
+                    <p class="text-ink-muted text-base sm:text-lg max-w-xl mx-auto mb-8 leading-relaxed">
+                        Escríbenos por nuestras redes sociales o visítanos en <strong>La Casa de Cultura</strong> para donar alimento, preguntar por adopciones o enterarte de las jornadas gratuitas de vacunación.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center gap-4">
+                        <a href="https://www.facebook.com/share/1F4hgNzBPh/" target="_blank" rel="noopener noreferrer"
+                           aria-label="Buscar Festin Peludo en Facebook"
+                           class="inline-flex items-center gap-2 bg-paper-card text-ink font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                            Facebook <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="https://www.instagram.com/festin_peludo?cnvx=MXNtbWw2bnlxdGtrcw==" target="_blank" rel="noopener noreferrer"
+                           aria-label="Buscar Festin Peludo en Instagram"
+                           class="inline-flex items-center gap-2 bg-terracotta text-paper font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                            Instagram <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hacienda+Laureles%2C+Hacienda+El+Nogal+esq%2C+Hacienda+Cuautitlan%2C+54840+Cuautitl%C3%A1n%2C+M%C3%A9x." target="_blank" rel="noopener noreferrer"
+                           aria-label="Ver ubicación de La Casa de Cultura en Google Maps"
+                           class="inline-flex items-center gap-2 bg-paper-card text-ink font-semibold px-6 py-3.5 rounded-full border-editorial shadow-editorial-sm hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all">
+                            Google Maps <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-ink/15 bg-paper-warm py-10">
+        <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <a href="#inicio" class="font-serif text-xl font-bold text-ink">
+                festin<span class="text-terracotta italic font-semibold">peludo</span>
+            </a>
+            <p class="text-ink-muted text-center">Albergue comunitario en La Casa de Cultura • Hacienda Cuautitlán, Estado de México.</p>
+            <a href="#inicio" class="font-semibold text-ink hover:text-terracotta transition-colors">
+                Volver arriba →
+            </a>
+        </div>
+    </footer>
+
+        <script defer src="script.js"></script>
+</body>
+</html>

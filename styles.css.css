@@ -1,0 +1,188 @@
+body {
+            background-color: #FAF6F0;
+            color: #23201E;
+            font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-image: none;
+            overflow-x: hidden;
+        }
+
+        .border-editorial {
+    border: 1px solid rgba(35, 32, 30, 0.24);
+}
+
+.shadow-editorial,
+.shadow-editorial-sm {
+    box-shadow: 0 6px 18px rgba(35, 32, 30, 0.08) !important;
+}
+
+.shadow-editorial-terracotta {
+    box-shadow: 0 6px 18px rgba(200, 90, 50, 0.12) !important;
+}
+
+.hero-photo-frame {
+    overflow: hidden;
+    border: 1px solid rgba(35, 32, 30, 0.18);
+    border-left: 5px solid #C85A32;
+    border-bottom: 5px solid #D99B38;
+    border-radius: 14px;
+}
+
+.image-pentagon {
+    clip-path: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%);
+        }
+
+.support-pentagon-card {
+    position: relative;
+    padding: 2rem 2.5rem 6rem !important;
+    border: 1px solid rgba(35, 32, 30, 0.24) !important;
+    border-radius: 0 !important;
+    background: #FFFDF9 !important;
+    box-shadow: none !important;
+    clip-path: polygon(0 0, 100% 0, 100% 84%, 50% 100%, 0 84%);
+}
+
+@media (min-width: 1280px) {
+    header .site-nav {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        justify-content: initial;
+        width: 100%;
+        max-width: none;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .site-brand {
+        grid-column: 1;
+        justify-self: start;
+    }
+
+    header .desktop-nav {
+        grid-column: 2;
+        justify-self: center;
+        gap: 1.625rem;
+        font-size: 0.875rem;
+    }
+
+    .desktop-nav .desktop-help-link {
+        margin-left: 0;
+        padding: 0.5rem 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none !important;
+        color: #C85A32;
+    }
+
+    .desktop-nav .desktop-help-link:hover {
+        text-decoration: underline;
+        transform: none;
+    }
+
+    #menu-toggle {
+        grid-column: 3;
+        justify-self: end;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1279.99px) {
+    header .site-nav {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        justify-content: initial;
+        width: 100%;
+        max-width: none;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    header .site-brand {
+        grid-column: 1;
+        justify-self: start;
+        gap: 0.5rem;
+    }
+
+    header .site-brand > span:last-child {
+        font-size: 1.125rem;
+    }
+
+    header .site-brand > span:last-child > span:last-child {
+        display: block;
+        width: 10rem;
+        max-width: 10rem;
+        white-space: normal;
+        line-height: 1.15;
+    }
+
+    header .desktop-nav {
+        grid-column: 2;
+        justify-self: center;
+        gap: 0.875rem;
+        font-size: 0.8125rem;
+    }
+
+    #menu-toggle {
+        grid-column: 3;
+        justify-self: end;
+    }
+}
+
+        .hand-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .hand-underline::after {
+            content: "";
+            position: absolute;
+            left: -2px;
+            right: -2px;
+            bottom: 2px;
+            height: 8px;
+            background-color: rgba(217, 155, 56, 0.42);
+            z-index: -1;
+            border-radius: 4px;
+            transform: rotate(-0.8deg);
+        }
+
+        .reveal {
+            opacity: 1;
+            transform: none;
+            transition: opacity 0.65s ease-out, transform 0.65s ease-out;
+        }
+        html.js-enabled .reveal:not(.is-visible) {
+            opacity: 0;
+            transform: translateY(18px);
+        }
+        html.js-enabled .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes pulseBanner {
+            0% { transform: scale(1); box-shadow: 3px 3px 0px #23201E; }
+            40% { transform: scale(1.015); box-shadow: 0 0 0 6px rgba(200, 90, 50, 0.25), 5px 5px 0px #C85A32; }
+            100% { transform: scale(1); box-shadow: 3px 3px 0px #23201E; }
+        }
+        .highlight-ubicacion {
+            animation: pulseBanner 1.6s ease-in-out;
+        }
+
+        .story-image-caption {
+            max-width: calc(100% - 1.5rem);
+            line-height: 1.35;
+            white-space: normal;
+        }
+
+        @media (max-width: 767px) {
+            #carousel-prev,
+            #carousel-next {
+                top: 31vw;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html.js-enabled .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
